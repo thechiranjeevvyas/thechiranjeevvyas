@@ -1,4 +1,4 @@
-![OpBento](https://opbento.vercel.app/api/bento/image?g=thechiranjeevvyas&z=fac70)<a href="https://git.io/typing-svg">
+![OpBento](https://opbento.vercel.app/api/bento/image?g=thechiranjeevvyas&z=5e57f)<a href="https://git.io/typing-svg">
   <img 
     src="https://readme-typing-svg.demolab.com?font=Roboto+Slab&duration=5000&color=9C0707FF&size=20&center=true&vCenter=true&width=750&lines=Red+Teamer,+Hunting+Vulnerabilities+And+Exploiting+Weaknesses;Offensive+Security+Specialist,+Turning+Exploits+Into+Insights;Ethical+Hacker+Driven+To+Test+And+Break+Systems;" 
     alt="Red Teamer, Offensive Security Specialist"

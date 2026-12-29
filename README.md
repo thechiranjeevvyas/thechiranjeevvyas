@@ -1,23 +1,45 @@
-![OpBento](https://opbento.vercel.app/api/bento/image?g=thechiranjeevvyas&z=5e57f)<a href="https://git.io/typing-svg">
-  <img 
-    src="https://readme-typing-svg.demolab.com?font=Roboto+Slab&duration=5000&color=9C0707FF&size=20&center=true&vCenter=true&width=750&lines=Red+Teamer,+Hunting+Vulnerabilities+And+Exploiting+Weaknesses;Offensive+Security+Specialist,+Turning+Exploits+Into+Insights;Ethical+Hacker+Driven+To+Test+And+Break+Systems;" 
-    alt="Red Teamer, Offensive Security Specialist"
-  />
-</a>
-<!--Tryhackme badge-->
-<img src="https://tryhackme-badges.s3.amazonaws.com/Xpl0itN1nja.png" alt="Your Image Badge" />
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img width="100%" src="profile/cards/header-light.svg" alt="Chiranjeev · Red Teamer &amp; Offensive Security Specialist · internet"></picture>
+</p>
 
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img width="100%" src="profile/cards/about-light.svg" alt="Build a pixel-grid GitHub profile · today / Update CEH v12 study notes · May 2026 / Add offline password masking with Mask-IT · Aug 2025 / Start Fortress for malware detection · May 2024"></picture>
+</p>
 
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img width="100%" src="profile/cards/stack-light.svg" alt="Python, Go, Bash, PowerShell, C++, JavaScript, TypeScript, Dart, HTML5, CSS, Node.js, Next.js, PostgreSQL, Google Cloud, TensorFlow, Figma"></picture>
+</p>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=thechiranjeevvyas&label=Profile%20views&color=0e75b6&style=flat" alt="thechiranjeevvyas" /> </p>
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" src="profile/cards/stats-light.svg" alt="Sample data · Commits 482, PRs 34, Issues 18, Stars 76, Repos 27"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" src="profile/cards/languages-light.svg" alt="Sample data · Python 38%, TypeScript 24%, JavaScript 17%, Go 11%, HTML 6%, CSS 4%"></picture>
+</p>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/chiranjeev-vyas) 
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt="Sample data · 765 contributions 2025-01-01 – 2025-12-31, 0 current streak No streak, 29 longest streak Jul 10 – Aug 7"></picture>
+</p>
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Solidity](https://img.shields.io/badge/Solidity-%23363636.svg?style=for-the-badge&logo=solidity&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139) ![Tampermonkey](https://img.shields.io/badge/tampermonkey-%2300485B.svg?style=for-the-badge&logo=tampermonkey&logoColor=white) ![TOR](https://img.shields.io/badge/tor-%237E4798.svg?style=for-the-badge&logo=tor-project&logoColor=white)
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img width="100%" src="profile/cards/projects-light.svg" alt="Projects"></picture>
+</p>
 
-<div align="center">
-  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
-</div>
+<p align="center">
+<a href="https://github.com/thechiranjeevvyas/Kavach"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img width="49%" src="profile/cards/project-1-light.svg" alt="Kavach · Redacts sensitive text before it reaches a language model. Python"></picture></a>
+<a href="https://github.com/thechiranjeevvyas/SafeURL"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img width="49%" src="profile/cards/project-2-light.svg" alt="SafeURL · Uses a neural network to flag potentially malicious URLs. Jupyter Notebook"></picture></a>
+</p>
 
+<p align="center">
+<a href="https://github.com/thechiranjeevvyas/Fortress"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img width="49%" src="profile/cards/project-3-light.svg" alt="Fortress · Detects malware through a Django web interface. Python"></picture></a>
+<a href="https://github.com/thechiranjeevvyas/Mask-IT"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><img width="49%" src="profile/cards/project-4-light.svg" alt="Mask-IT · Obscures passwords locally and works offline. HTML"></picture></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/thechiranjeevvyas"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg"><img width="23%" src="profile/cards/link-1-light.svg" alt="GitHub"></picture></a>
+<a href="https://www.linkedin.com/in/chiranjeev--vyas/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg"><img width="23%" src="profile/cards/link-2-light.svg" alt="LinkedIn"></picture></a>
+<a href="https://chiranjeev--portfolio.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg"><img width="23%" src="profile/cards/link-3-light.svg" alt="Portfolio"></picture></a>
+<a href="https://tryhackme.com/p/Xpl0itN1nja/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg"><img width="23%" src="profile/cards/link-4-light.svg" alt="TryHackMe"></picture></a>
+</p>
+
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img width="100%" src="profile/cards/footer-light.svg" alt="git push origin main · Everything up-to-date"></picture>
+</p>

@@ -1,0 +1,49 @@
+{
+  "username": "thechiranjeevvyas",
+  "name": "Chiranjeev",
+  "role": "Red Teamer & Offensive Security Specialist",
+  "location": "internet",
+  "photo": "avatar.jpg",
+  "crop": { "left": 47, "top": 77, "width": 366, "height": 366 },
+  "about": [
+    ["Build a pixel-grid GitHub profile", "today"],
+    ["Update CEH v12 study notes", "May 2026"],
+    ["Add offline password masking with Mask-IT", "Aug 2025"],
+    ["Start Fortress for malware detection", "May 2024"]
+  ],
+  "stack": ["Python","Go","Bash","PowerShell","C++","JavaScript","TypeScript","Dart","HTML5","CSS","Node.js","Next.js","PostgreSQL","Google Cloud","TensorFlow","Figma"],
+  "projects": [
+    {
+      "name": "Kavach",
+      "url": "https://github.com/thechiranjeevvyas/Kavach",
+      "description": "Redacts sensitive text before it reaches a language model.",
+      "language": "Python", "tags": ["privacy","LLMs"]
+    },
+    {
+      "name": "SafeURL",
+      "url": "https://github.com/thechiranjeevvyas/SafeURL",
+      "description": "Uses a neural network to flag potentially malicious URLs.",
+      "language": "Jupyter Notebook", "tags": ["ML","web"]
+    },
+    {
+      "name": "Fortress",
+      "url": "https://github.com/thechiranjeevvyas/Fortress",
+      "description": "Detects malware through a Django web interface.",
+      "language": "Python", "tags": ["Django","malware"]
+    },
+    {
+      "name": "Mask-IT",
+      "url": "https://github.com/thechiranjeevvyas/Mask-IT",
+      "description": "Obscures passwords locally and works offline.",
+      "language": "HTML", "tags": ["offline","privacy"]
+    }
+  ],
+  "links": {
+    "Instagram": "",
+    "GitHub": "https://github.com/thechiranjeevvyas",
+    "LinkedIn": "https://www.linkedin.com/in/chiranjeev--vyas/",
+    "Email": "",
+    "Portfolio": "https://chiranjeev--portfolio.vercel.app/",
+    "TryHackMe": "https://tryhackme.com/p/Xpl0itN1nja/"
+  }
+}

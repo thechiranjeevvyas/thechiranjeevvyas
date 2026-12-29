@@ -11,12 +11,12 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" src="profile/cards/stats-light.svg" alt="Sample data · Commits 482, PRs 34, Issues 18, Stars 76, Repos 27"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" src="profile/cards/languages-light.svg" alt="Sample data · Python 38%, TypeScript 24%, JavaScript 17%, Go 11%, HTML 6%, CSS 4%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" src="profile/cards/stats-light.svg" alt="Commits 119, PRs 0, Issues 0, Stars 33, Repos 20"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" src="profile/cards/languages-light.svg" alt="Jupyter Notebook 66%, JavaScript 9%, TypeScript 8%, HTML 8%, CSS 5%, Other 4%"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt="Sample data · 765 contributions 2025-01-01 – 2025-12-31, 0 current streak No streak, 29 longest streak Jul 10 – Aug 7"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt="461 contributions 2025-12-28 – 2026-12-29, 1 current streak Dec 28 – Dec 28, 30 longest streak Mar 25 – Apr 23"></picture>
 </p>
 
 <p align="center">
